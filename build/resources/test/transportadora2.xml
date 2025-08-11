@@ -1,0 +1,7 @@
+<ns:nfeProc xmlns:ns="http://www.portalfiscal.inf.br/nfe">
+    <ns:transp>
+        <ns:transporta>
+            <ns:CNPJ>2</ns:CNPJ>
+        </ns:transporta>
+    </ns:transp>
+</ns:nfeProc>

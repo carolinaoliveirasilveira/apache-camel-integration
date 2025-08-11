@@ -1,0 +1,40 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.5.4'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.apachecamel'
+version = '0.0.1-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.apache.camel.springboot:camel-spring-boot-starter:4.11.0'
+    implementation 'org.apache.camel.springboot:camel-platform-http-starter:4.11.0'
+    implementation 'org.apache.camel:camel-undertow:4.11.0'
+    implementation 'org.apache.camel.springboot:camel-file-starter:4.11.0'
+    implementation 'org.apache.camel.springboot:camel-xpath-starter:4.11.0'
+    implementation 'org.apache.camel.springboot:camel-http-starter:4.11.0'
+    implementation 'org.apache.camel.springboot:camel-direct-starter:4.11.0'
+
+    // 🧪 Testes
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'org.apache.camel.springboot:camel-test-spring-junit5:4.11.0'
+    testImplementation 'org.apache.camel.springboot:camel-spring-boot-starter-test:4.11.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

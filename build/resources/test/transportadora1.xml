@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe">
+    <transp>
+        <transporta>
+            <CNPJ>1</CNPJ>
+        </transporta>
+    </transp>
+    <infAdic>
+        <obsCont xCampo="PEDIDO1">
+            <xTexto>12345</xTexto>
+        </obsCont>
+    </infAdic>
+</nfeProc>
